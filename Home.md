@@ -6,7 +6,8 @@ Software Structure is presented as following.
 0. Loading of project info and store in database
 0.1 Loading geometrical and geoposition info.
 0.2 Loading of Well logs and pre process as mentioned in papers.
-0.3 Perfshot event detection
+0.3 Perfshot event detection and quality control. Plot waveforms, timeline, and geometry.
+0.4 Calculate the geophone orientation and store in the database.
 
 1. Signal pre-processing.
 1.1 DC removal.
