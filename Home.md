@@ -40,3 +40,5 @@ Software Structure is presented as following.
 ## 4. Magnitude Estimation (Look for projects in Obspy for this step).
 
 ## 5. Source mechanisms.
+
+##[[Installation| Installation]]##
