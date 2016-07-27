@@ -42,3 +42,4 @@ Software Structure is presented as following.
 ## 5. Source mechanisms.
 
 ##[[Installation| Installation]]##
+##[[Python Code Tips| Python-tips]]##
