@@ -63,8 +63,17 @@ In case conda cannot find the pack, try to find it in anaconda.org
 * django
 
 
-4) Runing Django Server:
-Let’s verify your Django project works. Change into the outer _project_ directory, if you haven’t already, and run the following commands:
+4-1)Directories:
+`mysite/
+    manage.py
+    mysite/
+        __init__.py
+        settings.py
+        urls.py
+        wsgi.py`
+
+4-2) Runing Django Server:
+Let’s verify your Django project works. Change into the outer _myproject_ directory, if you haven’t already, and run the following commands:
 
 `$  python manage.py runserver`
 
@@ -78,7 +87,7 @@ _You have unapplied migrations; your app may not work properly until they are ap
 _Run 'python manage.py migrate' to apply them._
 
 _August 26, 2016 - 15:50:53_
-_Django version 1.10, using settings 'project.settings'_
+_Django version 1.10, using settings 'myproject.settings'_
 _Starting development server at http://127.0.0.1:8000/_
 _Quit the server with CONTROL-C._
 
