@@ -83,3 +83,4 @@ _Starting development server at http://127.0.0.1:8000/_
 _Quit the server with CONTROL-C._
 
 
+GO: http://127.0.0.1:8000/admin/ to start using the system.
