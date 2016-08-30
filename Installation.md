@@ -11,56 +11,56 @@ Follow this instructions to finish Conda installation http://conda.pydata.org/do
 The command is "conda install packname"
 In case conda cannot find the pack, try to find it in anaconda.org
 
-anaconda-client
-clyent
-cycler
-decorator
-flake8
-freetype
-future
-libgfortran
-libpng
-libxml2
-libxslt
-llvmlite
-lxml
-matplotlib
-mccabe
-mkl
-mpmath
-nose
-numba
-numpy
-obspy
-openssl
-pandas
-pep8
-pip
-proj.4
-pyflakes
-pyparsing
-pyproj
-pyqt
-python
-python-dateutil
-pytz
-pyyaml
-qt
-readline
-requests
-scipy
-setuptools
-sip
-six
-sqlalchemy
-sqlite
-sympy
-tk
-wheel
-xz
-yaml
-zlib
-django
+* anaconda-client
+* clyent
+* cycler
+* decorator
+* flake8
+* freetype
+* future
+* libgfortran
+* libpng
+* libxml2
+* libxslt
+* llvmlite
+* lxml
+* matplotlib
+* mccabe
+* mkl
+* mpmath
+* nose
+* numba
+* numpy
+* obspy
+* openssl
+* pandas
+* pep8
+* pip
+* proj.4
+* pyflakes
+* pyparsing
+* pyproj
+* pyqt
+* python
+* python-dateutil
+* pytz
+* pyyaml
+* qt
+* readline
+* requests
+* scipy
+* setuptools
+* sip
+* six
+* sqlalchemy
+* sqlite
+* sympy
+* tk
+* wheel
+* xz
+* yaml
+* zlib
+* django
 
 
 4) Runing Django Server:
