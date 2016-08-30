@@ -60,4 +60,25 @@ wheel
 xz
 yaml
 zlib
+django
+
+
+4) Runing Django Server:
+Let’s verify your Django project works. Change into the outer _project_ directory, if you haven’t already, and run the following commands:
+
+$ python manage.py runserver
+
+You’ll see the following output on the command line:
+
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have unapplied migrations; your app may not work properly until they are applied.
+Run 'python manage.py migrate' to apply them.
+
+August 26, 2016 - 15:50:53
+Django version 1.10, using settings 'project.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
 
