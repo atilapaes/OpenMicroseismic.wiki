@@ -64,13 +64,13 @@ In case conda cannot find the pack, try to find it in anaconda.org
 
 
 4-1)Directories:
-`mysite/
-    manage.py
-    mysite/
-        __init__.py
-        settings.py
-        urls.py
-        wsgi.py`
+`mysite/`
+    `manage.py`
+    `mysite/`
+        `__init__.py`
+        `settings.py`
+        `urls.py`
+        `wsgi.py`
 
 4-2) Runing Django Server:
 Let’s verify your Django project works. Change into the outer _myproject_ directory, if you haven’t already, and run the following commands:
