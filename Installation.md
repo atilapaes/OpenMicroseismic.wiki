@@ -66,19 +66,20 @@ django
 4) Runing Django Server:
 Let’s verify your Django project works. Change into the outer _project_ directory, if you haven’t already, and run the following commands:
 
-$ python manage.py runserver
+`$  python manage.py runserver`
 
 You’ll see the following output on the command line:
 
-Performing system checks...
+_Performing system checks..._
 
-System check identified no issues (0 silenced).
+_System check identified no issues (0 silenced)._
 
-You have unapplied migrations; your app may not work properly until they are applied.
-Run 'python manage.py migrate' to apply them.
+_You have unapplied migrations; your app may not work properly until they are applied._
+_Run 'python manage.py migrate' to apply them._
 
-August 26, 2016 - 15:50:53
-Django version 1.10, using settings 'project.settings'
-Starting development server at http://127.0.0.1:8000/
-Quit the server with CONTROL-C.
+_August 26, 2016 - 15:50:53_
+_Django version 1.10, using settings 'project.settings'_
+_Starting development server at http://127.0.0.1:8000/_
+_Quit the server with CONTROL-C._
+
 
